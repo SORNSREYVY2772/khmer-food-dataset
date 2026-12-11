@@ -1,0 +1,102 @@
+[
+  {
+    "dish_id": "KH001",
+    "khmer_name": "អាម៉ុក",
+    "english_name": "Fish Amok",
+    "category": "Main dish",
+    "description": "Fish steamed in coconut milk and kroeung.",
+    "image": "",
+    "source": "Compiled by Mavy",
+    "license": "CC BY 4.0"
+  },
+  {
+    "dish_id": "KH002",
+    "khmer_name": "ឡុកឡាក់",
+    "english_name": "Lok Lak",
+    "category": "Main dish",
+    "description": "Marinated beef stir-fried and served with a lime and pepper sauce.",
+    "image": "",
+    "source": "Compiled by Mavy",
+    "license": "CC BY 4.0"
+  },
+  {
+    "dish_id": "KH003",
+    "khmer_name": "គុយទាវ",
+    "english_name": "Kuy Teav",
+    "category": "Noodle soup",
+    "description": "Rice noodle soup with a clear broth, pork or beef, and herbs.",
+    "image": "",
+    "source": "Compiled by Mavy",
+    "license": "CC BY 4.0"
+  },
+  {
+    "dish_id": "KH004",
+    "khmer_name": "នំបញ្ចុកសម្លរខ្មែរ",
+    "english_name": "Nom Banh Chok",
+    "category": "Noodle dish",
+    "description": "Rice noodles with a green fish soup and fresh vegetables.",
+    "image": "",
+    "source": "Compiled by Mavy",
+    "license": "CC BY 4.0"
+  },
+  {
+    "dish_id": "KH005",
+    "khmer_name": "សម្លម្ជូរ",
+    "english_name": "Samlor Machu",
+    "category": "Soup",
+    "description": "Sour soup made with meat, fish, or seafood, vegetables, and tamarind.",
+    "image": "",
+    "source": "Compiled by Mavy",
+    "license": "CC BY 4.0"
+  },
+  {
+    "dish_id": "KH006",
+    "khmer_name": "បាយសាច់ជ្រូក",
+    "english_name": "Bai Sach Chrouk",
+    "category": "Rice dish",
+    "description": "Grilled marinated pork served over rice and pickled vegetables.",
+    "image": "",
+    "source": "Compiled by Mavy",
+    "license": "CC BY 4.0"
+  },
+  {
+    "dish_id": "KH007",
+    "khmer_name": "សម្លកកូរ",
+    "english_name": "Samlor Korko",
+    "category": "Soup",
+    "description": "Thick vegetable soup made with kroeung, prahok, and roasted ground rice.",
+    "image": "",
+    "source": "Compiled by Mavy",
+    "license": "CC BY 4.0"
+  },
+  {
+    "dish_id": "KH008",
+    "khmer_name": "ប្រហុកខ្ទិះ",
+    "english_name": "Prahok Ktis",
+    "category": "Dip / side dish",
+    "description": "A dip made with fermented fish paste, coconut milk, minced pork, and kroeung.",
+    "image": "",
+    "source": "Compiled by Mavy",
+    "license": "CC BY 4.0"
+  },
+  {
+    "dish_id": "KH009",
+    "khmer_name": "នំប៉័ងសាច់",
+    "english_name": "Num Pang",
+    "category": "Street food",
+    "description": "A Khmer baguette sandwich with local fillings such as pâté, meat, and pickles.",
+    "image": "",
+    "source": "Compiled by Mavy",
+    "license": "CC BY 4.0"
+  },
+  {
+    "dish_id": "KH010",
+    "khmer_name": "បាយឆា",
+    "english_name": "Bai Cha",
+    "category": "Rice dish",
+    "description": "Bai Cha is Cambodian fried rice made by stir-frying cooked rice with eggs, vegetables, meat, and seasonings.",
+    "image": "",
+    "source": "Compiled by Mavy",
+    "license": "CC BY 4.0"
+  }
+]
